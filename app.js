@@ -28,17 +28,11 @@ function render() {
         const content = document.createElement('div');
         content.className = 'card-content';
         
-        const list = document.createElement('ul');
-        list.className = 'protocol-list';
+        const rawContent = document.createElement('div');
+        rawContent.className = 'raw-content';
+        rawContent.textContent = section.content;
         
-        section.items.forEach(item => {
-            const li = document.createElement('li');
-            // rudimentary parsing for 'code' style emphasis in text
-            li.innerHTML = item.replace(/`([^`]+)`/g, '<code>$1</code>');
-            list.appendChild(li);
-        });
-        
-        content.appendChild(list);
+        content.appendChild(rawContent);
         card.appendChild(header);
         card.appendChild(content);
         

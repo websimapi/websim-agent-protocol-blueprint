@@ -185,23 +185,16 @@ main {
     transition: max-height 0.8s ease-in-out;
 }
 
-.protocol-list {
-    list-style: none;
-    font-size: 0.9rem;
-    line-height: 1.6;
-}
-
-.protocol-list li {
-    margin-bottom: 0.8rem;
-    position: relative;
-    padding-left: 1.2rem;
-}
-
-.protocol-list li::before {
-    content: '>';
-    position: absolute;
-    left: 0;
-    color: var(--accent-dim);
+.raw-content {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    color: #b8c0ff;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 1rem;
+    border-radius: 4px;
+    border: 1px solid rgba(65, 90, 119, 0.3);
 }
 
 .sub-header {
