@@ -70,6 +70,6 @@ For each change you want to make, output:
 Each SEARCH/REPLACE block has this format:
 \`\`\`
 <<<<<<< SEARCH
-exact text to find
+replacement text
 =======
 replacement text
